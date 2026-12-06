@@ -1,4 +1,4 @@
-import {KGM_MIRRORS} from '../consts';
+import {KGM_MIRRORS} from '../consts.js';
 
 const PLAYLIST_TIMEOUT_MS = 10000;
 

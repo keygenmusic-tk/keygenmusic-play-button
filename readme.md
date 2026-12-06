@@ -7,8 +7,6 @@ Chrome, Edge, Opera, and Firefox Extension for playing awesome chiptune from key
 
 It plays mp3 version (not tracker) from mp3 mirror.
 
-It uses [mv3-parcel-webext-template](https://github.com/onikienko/mv3-parcel-webext-template) for manifest v3 builds.
-
 Install for your browser:
 
 - **[Chrome](https://chrome.google.com/webstore/detail/keygenjukebox-play-button/olephdnjkkjiidgifanfiimkbbcaogid)**

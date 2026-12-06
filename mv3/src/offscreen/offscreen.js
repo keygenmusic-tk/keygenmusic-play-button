@@ -1,6 +1,6 @@
-import logo128 from 'data-url:../images/128.png';
-import {KGM_MIRRORS, MSG_CMD} from '../consts';
-import {Player} from './Player';
+import {ARTWORK_128} from './artwork.js';
+import {KGM_MIRRORS, MSG_CMD} from '../consts.js';
+import {Player} from './Player.js';
 
 
 /**
@@ -19,7 +19,7 @@ const initPlayer = (playlist, mirrors, preferredMirror) => {
                 title: e.detail.info,
                 artwork: [
                     // add also 96, 192, 256, 384 and 512
-                    {src: logo128, sizes: '128x128', type: 'image/png'},
+                    {src: ARTWORK_128, sizes: '128x128', type: 'image/png'},
                 ],
             });
         }

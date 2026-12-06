@@ -1,7 +1,7 @@
-import {ALARM_UPD_PLAYLIST, KGM_MIRRORS, MSG_CMD, STORAGE_NAME} from '../consts';
-import {enableAlarm, setupOffscreenDocument} from '../utils/chromeUtils';
-import {humanTime} from '../utils/utils';
-import {fetchAndUpdateList, getPlaylist} from './playlist';
+import {ALARM_UPD_PLAYLIST, KGM_MIRRORS, MSG_CMD, STORAGE_NAME} from '../consts.js';
+import {enableAlarm, setupOffscreenDocument} from '../utils/chromeUtils.js';
+import {humanTime} from '../utils/utils.js';
+import {fetchAndUpdateList, getPlaylist} from './playlist.js';
 
 
 const updateTotalPlayed = async (newTime = 0) => {

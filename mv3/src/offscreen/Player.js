@@ -1,4 +1,4 @@
-import {shuffleArray} from '../utils/utils';
+import {shuffleArray} from '../utils/utils.js';
 
 const MIRROR_CHECK_TIMEOUT_MS = 3000;
 const AUDIO_START_TIMEOUT_MS = 10000;
